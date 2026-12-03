@@ -5,5 +5,6 @@ import { reading4 } from "./reading4/data";
 import { reading5 } from "./reading5/data";
 import { reading6 } from "./reading6/data";
 import { reading7 } from "./reading7/data";
+import { reading8 } from "./reading8/data";
 
-export const readings = [reading1, reading2, reading3, reading4, reading5, reading6, reading7]
+export const readings = [reading1, reading2, reading3, reading4, reading5, reading6, reading7, reading8]
